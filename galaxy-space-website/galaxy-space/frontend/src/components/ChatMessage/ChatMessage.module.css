@@ -1,0 +1,88 @@
+.messageRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.7rem;
+  animation: fadeInUp 0.3s ease forwards;
+}
+
+.userRow { flex-direction: row-reverse; }
+.botRow { flex-direction: row; }
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 2px solid rgba(255,255,255,0.2);
+}
+
+.avatarEmoji { font-size: 1.3rem; }
+
+.bubble {
+  max-width: 70%;
+  padding: 0.8rem 1rem;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.userBubble {
+  background: linear-gradient(135deg, rgba(0,245,255,0.25), rgba(255,45,120,0.25));
+  border: 1px solid rgba(0,245,255,0.3);
+  border-bottom-right-radius: 4px;
+}
+
+.botBubble {
+  background: linear-gradient(135deg, rgba(57,255,20,0.15), rgba(0,245,255,0.15));
+  border: 1px solid rgba(57,255,20,0.25);
+  border-bottom-left-radius: 4px;
+}
+
+.senderLabel {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: rgba(255,255,255,0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.messageText {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--white);
+}
+
+.timestamp {
+  font-size: 0.65rem;
+  color: rgba(255,255,255,0.3);
+  align-self: flex-end;
+}
+
+/* Animation keyframes */
+@keyframes fadeInUp {
+  from {
+    
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animation keyframes */
+@keyframes fadeInUp {
+  from {
+    
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

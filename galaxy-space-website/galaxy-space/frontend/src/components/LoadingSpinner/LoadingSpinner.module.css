@@ -1,0 +1,35 @@
+.spinnerWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.orbit {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.planet {
+  font-size: 2.5rem;
+  animation: spin-slow 4s linear infinite;
+}
+
+.satellite {
+  position: absolute;
+  font-size: 1.2rem;
+  animation: orbit 1.5s linear infinite;
+}
+
+.loadingText {
+  font-family: var(--font-space);
+  font-size: 0.85rem;
+  color: var(--cosmic-cyan);
+  animation: pulse-glow 1.5s ease-in-out infinite;
+  letter-spacing: 0.1em;
+}
